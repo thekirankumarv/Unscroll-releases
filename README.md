@@ -45,7 +45,7 @@ A quiet Android app that counts real swipes in Reels, Shorts, Spotlight and TikT
 
 Needs Android 10 or newer.
 
-If **Play Protect** warns that *this app can request access to sensitive data*, that's because Unscroll uses an accessibility service. Tap **More details → Install anyway**. If it is blocked outright, open **Play Store → profile → Play Protect → ⚙ → turn off Scan apps with Play Protect**, install Unscroll, then turn it back on.
+If **Play Protect** suggests an *app scan*, tap **More details → Install without scanning** (or let it scan). If it warns that *this app can request access to sensitive data*, that's because Unscroll uses an accessibility service; tap **More details → Install anyway**. If it is blocked outright, open **Play Store → profile → Play Protect → ⚙ → turn off Scan apps with Play Protect**, install Unscroll, then turn it back on.
 
 On Android 13 and newer, apps installed from outside the Play Store can't use accessibility until you allow it: tap **App info** on the same card, then **⋮ → Allow restricted settings**, and turn the service on.
 
@@ -118,6 +118,7 @@ Time is counted only while you're actually scrolling, not while a single video p
   <img src="screenshots/03-features.png" width="180" alt="Features" />
   <img src="screenshots/04-limit-bedtime.png" width="180" alt="Daily limit and bedtime" />
   <img src="screenshots/05-apps-updates.png" width="180" alt="Watched apps and updates" />
+  <img src="screenshots/23-update.png" width="180" alt="Update available" />
 </p>
 
 ### Intro
