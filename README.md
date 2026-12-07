@@ -15,6 +15,8 @@ A quiet Android app that counts real swipes in Reels, Shorts, Spotlight and TikT
 
 ### [⬇ Download the latest APK](https://github.com/thekirankumarv/Unscroll-releases/releases/latest)
 
+**[tryunscroll.vercel.app](https://tryunscroll.vercel.app)** · features, every screen and a step-by-step install guide
+
 </div>
 
 <p align="center">
