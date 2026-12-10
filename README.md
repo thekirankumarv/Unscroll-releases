@@ -195,6 +195,12 @@ Some phones switch accessibility services off after an update or to save battery
 </details>
 
 <details>
+<summary><b>A banking or UPI app won't open while Unscroll is on.</b></summary>
+
+Some payment apps refuse to run while any accessibility service is switched on. Open Unscroll and tap **Pause for a payment app**: it turns itself off in one tap, and your stats and settings stay. When you're done, tap **Accessibility** on the **Paused for a payment** card and switch Unscroll back on (Android doesn't let apps switch this on themselves). To make that quicker, turn on **Unscroll shortcut** on its Accessibility page once; then holding both volume keys switches Unscroll on or off from anywhere.
+</details>
+
+<details>
 <summary><b>Can I turn a rule off when I really need to?</b></summary>
 
 Yes, every rule can be turned off. Loosening one (turning it off, or raising your limit) takes a 60-second wait first. Tightening is instant.
